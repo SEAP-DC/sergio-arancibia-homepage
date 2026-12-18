@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# artefacto de deploy a Netlify (se genera de docs/)
+site_netlify.zip
+
 # docs se commitea a propósito: GitHub Pages sirve desde main/docs (deploy from branch, sin CI)
 !docs
 
